@@ -79,6 +79,14 @@ const PRODUCT_DETAILS = {
     specs: [["Tipo", "Perchero y zapatero 4 en 1"], ["Uso", "Interior del hogar"], ["Armado", "Fácil, con instrucciones"], ["Incluye", "Estructura y piezas de ensamble"]],
     note: ""
   },
+  111: {
+    headline: "Sonríe con seguridad: dientes blancos y parejos en minutos",
+    description: "Juego de carillas dentales estéticas removibles, superior e inferior, hechas en polipropileno microfino: ultrafino, flexible y de color blanco natural. Se moldean en casa con agua caliente en unos 5 minutos usando las tiritas de silicona que vienen incluidas, sin ir al consultorio. Te las pones cuando quieras y te las quitas para guardarlas en su estuche.",
+    benefits: ["Sonrisa blanca y pareja mientras las llevas puestas", "Se moldean en casa con agua caliente en unos 5 minutos", "Removibles: no se pegan ni hay que limar los dientes", "Te permiten comer, tomar café y sonreír en las fotos sin taparte la boca"],
+    howto: "Mete una tirita blanca de silicona en agua bien caliente hasta que se ponga blandita y transparente. Cuando esté tibia, pégala por dentro de la carilla, ponte la carilla y presiónala con tus dedos, labios y lengua. Endurécela con hielo o agua fría, retírala y métela en agua bien fría para que quede firme. Repite con la de abajo.",
+    specs: [["Tipo", "Carillas dentales estéticas removibles"], ["Material", "Polipropileno microfino, ultrafino y flexible"], ["Color", "Blanco natural"], ["Ajuste", "Se moldean en casa con agua caliente (unos 5 min)"], ["Uso", "Hombre y mujer"], ["Incluye", "1 carilla superior, 1 carilla inferior, tiritas de silicona moldeable y estuche redondo"]],
+    note: "Son carillas estéticas: no son un tratamiento odontológico, no corrigen ni enderezan los dientes y no reemplazan la visita al odontólogo."
+  },
   9: {
     headline: "Cabello liso y arreglado en minutos",
     description: "El cepillo alisador FH909 es peinilla y plancha en un solo equipo: mientras peinas, sus dientes calientes separan, desenredan y alisan el cabello en una sola pasada. Calienta en 20 segundos, tiene 5 niveles de temperatura para tu tipo de cabello y una cubierta antiquemaduras para que no te quemes el cuero cabelludo. Se apaga solo a los 30 minutos.",
@@ -1681,6 +1689,12 @@ const PRODUCT_INFO = {
     ["Así de fácil", "Se arma fácil en casa", "Se arma en casa siguiendo las instrucciones incluidas.", "👌"],
     ["Dónde lo usas", "Habitación o entrada", "Habitaciones, entradas, pasillos y apartaestudios.", "📍"],
     ["Pensado para", "Espacios pequeños", "Quien tiene poco espacio o no tiene clóset.", "🏡"]
+  ]},
+  111: { rutina: "Sonrisa lista en minutos", filas: [
+    ["Sirve para", "Sonrisa blanca y pareja", "Cubrir tus dientes para que tu sonrisa se vea blanca y pareja mientras las llevas puestas."],
+    ["Cómo se usa", "Se moldean con agua caliente", "Ablanda la tirita de silicona en agua caliente, pégala en la carilla, póntela y presiona. Se endurece con agua fría."],
+    ["Cuándo", "Cuando quieras lucirte", "Fiestas, fotos, citas o el trabajo: te las pones y te las quitas cuando quieras."],
+    ["Ideal para", "Quien quiere sonreír sin taparse", "Hombres y mujeres que quieren sonreír con seguridad sin gastar en el consultorio."]
   ]},
   9: { rutina: "Liso rápido antes de salir", filas: [
     ["Sirve para", "Alisar y peinar a la vez", "Alisar y peinar en un solo paso, sin necesidad de plancha."],

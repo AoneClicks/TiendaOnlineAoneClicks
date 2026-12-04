@@ -17,6 +17,12 @@ const TALLAS_ANILLO = [{ name: "6", hint: "5.5 cm" }, { name: "7", hint: "6 cm" 
 const LETRAS_INICIAL = [{ name:"A" }, { name:"B" }, { name:"C" }, { name:"D" }, { name:"E" }, { name:"F" }, { name:"G" }, { name:"H" }, { name:"I" }, { name:"J" }, { name:"K" }, { name:"L" }, { name:"M" }, { name:"N" }, { name:"Ñ" }, { name:"O" }, { name:"P" }, { name:"Q" }, { name:"R" }, { name:"S" }, { name:"T" }, { name:"U" }, { name:"V" }, { name:"W" }, { name:"X" }, { name:"Y" }, { name:"Z" }];
 
 const PRODUCTS = [
+  // Cuidado facial y del cabello
+  { id: 111, name: "Carillas Dentales Estéticas Superior + Inferior", category: "Belleza", stock: 100, badge: "Exclusivo", tag: "✨ Nuevo", prices: { 1: 83900, 2: 101900, 3: 119900 }, image: "img/carillas-dentales.webp", gallery: ["img/carillas-dentales-2.webp", "img/carillas-dentales-3.webp", "img/carillas-dentales-4.webp", "img/carillas-dentales-5.webp"] },
+  { id: 3, name: "Tensorix Ojeras Bolsas Y Lineas", category: "Belleza", stock: 280, badge: "Verificado", prices: { 1: 80900, 2: 113900, 3: 144900 }, image: "img/tensorix-ojeras.webp" },
+  { id: 2, name: "Pala Ultrasonica Facial Jh", category: "Belleza", stock: 100, badge: "Verificado", prices: { 1: 90900, 2: 131900, 3: 173900 }, image: "img/pala-ultrasonica-facial-jh.webp" },
+  { id: 6, name: "Cepillo De Cabello Restaurador", category: "Belleza", stock: 48, badge: "Exclusivo", prices: { 1: 95900, 2: 143900, 3: 191900 }, image: "img/cepillo-restaurador.webp", gallery: ["img/cepillo-restaurador-2.webp", "img/cepillo-restaurador-3.webp", "img/cepillo-restaurador-4.webp"] },
+  { id: 9, name: "Cepillo Alisador De Cabello Fh909", category: "Belleza", stock: 225, badge: "Premium", prices: { 1: 71900, 2: 94900, 3: 116900 }, image: "img/cepillo-alisador-fh909.webp", gallery: ["img/cepillo-alisador-fh909-2.webp", "img/cepillo-alisador-fh909-3.webp"] },
   // Joyería y accesorios
   { id: 15, name: "Conjunto Corona Imperial: Pulsera de Balines 8 mm + Anillo", category: "Joyería", stock: 150, badge: "Exclusivo", tag: "🔥 +500 vendidos", prices: { 1: 119900, 2: 185900 }, unit: ["combo", "combos"], compareAt: 184900, promo: "Black Days", image: "img/conjunto-corona-imperial.webp", gallery: ["img/guia-tallas-anillo-2.webp", "img/conjunto-corona-imperial-video.mp4"],
     sizes: { label: "Talla del anillo", guide: "img/guia-tallas-anillo-2.webp", values: TALLAS_ANILLO } },
@@ -120,11 +126,6 @@ const PRODUCTS = [
   { id: 10, name: "Vyxion Pure Soursop", category: "Salud", stock: 100, badge: "Premium", prices: { 1: 95900, 2: 134800, 3: 173700 }, image: "img/vyxion-pure-soursop.webp" },
   { id: 11, name: "Drenaje Linfatico Gotas", category: "Salud", stock: 150, badge: "Premium", prices: { 1: 90900, 2: 126900, 3: 152900 }, image: "img/drenaje-linfatico-gotas.webp" },
   { id: 13, name: "Magnesium Citrate", category: "Salud", stock: 150, badge: "Premium", prices: { 1: 94000, 2: 132900, 3: 161900 }, image: "img/magnesium-citrate.webp" },
-  // Cuidado facial y del cabello
-  { id: 3, name: "Tensorix Ojeras Bolsas Y Lineas", category: "Belleza", stock: 280, badge: "Verificado", prices: { 1: 80900, 2: 113900, 3: 144900 }, image: "img/tensorix-ojeras.webp" },
-  { id: 2, name: "Pala Ultrasonica Facial Jh", category: "Belleza", stock: 100, badge: "Verificado", prices: { 1: 90900, 2: 131900, 3: 173900 }, image: "img/pala-ultrasonica-facial-jh.webp" },
-  { id: 6, name: "Cepillo De Cabello Restaurador", category: "Belleza", stock: 48, badge: "Exclusivo", prices: { 1: 95900, 2: 143900, 3: 191900 }, image: "img/cepillo-restaurador.webp", gallery: ["img/cepillo-restaurador-2.webp", "img/cepillo-restaurador-3.webp", "img/cepillo-restaurador-4.webp"] },
-  { id: 9, name: "Cepillo Alisador De Cabello Fh909", category: "Belleza", stock: 225, badge: "Premium", prices: { 1: 71900, 2: 94900, 3: 116900 }, image: "img/cepillo-alisador-fh909.webp", gallery: ["img/cepillo-alisador-fh909-2.webp", "img/cepillo-alisador-fh909-3.webp"] },
   // Iluminación solar
   { id: 4, name: "Reflector Solar 500 W", category: "Hogar", stock: 193, badge: "Verificado", prices: { 1: 326900, 2: 622900, 3: 923900 }, image: "img/reflector-solar-500w.webp" },
   { id: 12, name: "Luces LED Solares 200 Bombillos (12 m)", category: "Hogar", stock: 120, badge: "Verificado", prices: { 1: 99900, 2: 139900 }, image: "img/luces-led-solar-hd.webp", gallery: ["img/luces-led-solar-real.webp", "img/luces-led-solar-panel.webp", "img/luces-led-solar-control.webp"], colors: [{ name: "Blanco", swatch: "#f3f6ff" }, { name: "Multicolor", swatch: "conic-gradient(#ff4d4d, #ffd23f, #3ddc84, #3d8bff, #c04dff, #ff4d4d)" }, { name: "Amarillo", swatch: "#ffc53d", soldOut: true }] },
