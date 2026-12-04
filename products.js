@@ -18,7 +18,7 @@ const LETRAS_INICIAL = [{ name:"A" }, { name:"B" }, { name:"C" }, { name:"D" }, 
 
 const PRODUCTS = [
   // Cuidado facial y del cabello
-  { id: 111, name: "Carillas Dentales Estéticas Superior + Inferior", category: "Belleza", stock: 100, badge: "Exclusivo", tag: "✨ Nuevo", prices: { 1: 83900, 2: 101900, 3: 119900 }, image: "img/carillas-dentales.webp", gallery: ["img/carillas-dentales-2.webp", "img/carillas-dentales-3.webp", "img/carillas-dentales-4.webp", "img/carillas-dentales-5.webp"] },
+  { id: 111, name: "Carillas Dentales Estéticas Superior + Inferior", category: "Belleza", stock: 100, badge: "Exclusivo", tag: "✨ Nuevo", prices: { 1: 83900, 2: 101900, 3: 119900 }, image: "img/carillas-dentales-kit.webp", gallery: ["img/carillas-dentales.webp", "img/carillas-dentales-3.webp", "img/carillas-dentales-4.webp", "img/carillas-dentales-5.webp"] },
   { id: 3, name: "Tensorix Ojeras Bolsas Y Lineas", category: "Belleza", stock: 280, badge: "Verificado", prices: { 1: 80900, 2: 113900, 3: 144900 }, image: "img/tensorix-ojeras.webp" },
   { id: 2, name: "Pala Ultrasonica Facial Jh", category: "Belleza", stock: 100, badge: "Verificado", prices: { 1: 90900, 2: 131900, 3: 173900 }, image: "img/pala-ultrasonica-facial-jh.webp" },
   { id: 6, name: "Cepillo De Cabello Restaurador", category: "Belleza", stock: 48, badge: "Exclusivo", prices: { 1: 95900, 2: 143900, 3: 191900 }, image: "img/cepillo-restaurador.webp", gallery: ["img/cepillo-restaurador-2.webp", "img/cepillo-restaurador-3.webp", "img/cepillo-restaurador-4.webp"] },
